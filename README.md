@@ -11,6 +11,8 @@ I'd like to start out by saying:
 Therefore, alongside my preference for informality in communication (for reasons such as effectiveness, efficiency, conciseness, etc.),
 it may lack some professionality.
 
+Note for anyone viewing this as a portfolio: This does not include all of my work, as there are some private repos and some projects which I host on my own instance of Gitlab instead of here (which is not publicly accessible to anyone that can't VPN into my intranet, haha). If anyone is curious about anything here or any other projects I may be working on or may have worked on, feel free to send me an email.
+
 
 Please feel free to let me know your thoughts on anything I have here, 
 I'm always interested in learning more and hearing what people might think about certain things!
